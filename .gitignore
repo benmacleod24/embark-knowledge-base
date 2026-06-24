@@ -1,0 +1,7 @@
+# Stupid MAC file.
+.DS_STORE
+.DS_Store
+.ds_store
+
+# Ignore obsidian settings directory.
+.obsidian
